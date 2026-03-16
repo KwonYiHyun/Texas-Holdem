@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<PDL>
+  <packet name="S_PlayerConnect">
+    
+  </packet>
+  <packet name="C_PlayerConnect">
+    <string name="playerNickname"/>
+  </packet>
+	
+  <packet name="S_BroadcastEnterGame">
+  	<string name="playerName"/>
+	<int name="sessionId"/>
+  </packet>
+  <packet name="S_LeaveGame">
+	  
+  </packet>
+  <packet name="C_LeaveGame">
+	  
+  </packet>
+	
+  <packet name="S_BroadcastLeaveGame">
+  	<int name="playerName"/>
+	<int name="SessionId"/>
+  </packet>
+	
+  <packet name="S_PlayerList">
+  	<list name="player">
+  		<bool name="isSelf"/>
+  		<int name="playerId"/>
+  		<float name="posX"/>
+  		<float name="posY"/>
+  		<float name="posZ"/>
+  	</list>
+  </packet>
+	
+  <packet name="S_BroadcastMove">
+  	<int name="playerId"/>
+  	<float name="posX"/>
+  	<float name="posY"/>
+  	<float name="posZ"/>
+  </packet>
+	
+  <packet name="S_GameRoomList">
+    <list name="room">
+	  <int name="roomId"/>
+      <string name="roomName"/>
+      <int name="roomLimit"/>
+	  <int name="roomPlayers"/>
+	  <bool name="isStartGame"/>
+    </list>
+  </packet>
+  <packet name="C_GameRoomList">
+    
+  </packet>
+	
+  <packet name="S_GameChat">
+    <string name="playerName"/>
+    <int name="playerId"/>
+    <string name="chat"/>
+  </packet>
+  <packet name="C_GameChat">
+    <string name="playerName"/>
+    <string name="chat"/>
+  </packet>
+	
+  <packet name="S_CreateGameRoom">
+    
+  </packet>
+  <packet name="C_CreateGameRoom">
+    <string name="roomName"/>
+    <int name="roomLimit"/>
+  </packet>
+	
+  <packet name="S_GameRoomInfo">
+    <list name="players">
+      <string name="playerName"/>
+	  <int name="sessionId"/>
+	  <bool name="isReady"/>
+	  <bool name="isMine"/>
+	  <bool name="isLeader"/>
+    </list>
+    <string name="roomName"/>
+    <int name="roomLimit"/>
+    <int name="playerCount"/>
+  </packet>
+  <packet name="C_GameRoomInfo">
+
+  </packet>
+	
+  <packet name="S_GameRoomConnectCall">
+    
+  </packet>
+  <packet name="C_GameRoomConnectCall">
+    <int name="roomId"/>
+  </packet>
+	
+  <packet name="S_GameRoomPlayerList">
+	<list name="players">
+      <string name="playerName"/>
+    </list>
+    <string name="roomName"/>
+    <int name="roomLimit"/>
+    <int name="playerCount"/>
+  </packet>
+  <packet name="C_GameRoomPlayerList">
+	
+  </packet>
+
+  <packet name="S_GameRoomInfoRefresh">
+  	
+  </packet>
+  <packet name="C_GameRoomInfoRefresh">
+  
+  </packet>
+  <packet name="C_InGameReady">
+  	<bool name="isReady"/>
+  </packet>
+  <packet name="S_GameStart">
+	<bool name="isStart"/>  
+  </packet>
+  <packet name="C_GameStart">
+    
+  </packet>
+  <packet name="S_DealHoleCards">
+  	<list name="hand">
+  	  <int name="rank"/>
+  	  <int name="suit"/>
+  	</list>
+  </packet>
+  <packet name="C_DealHoleCards">
+  		
+  </packet>
+  <packet name="S_ChipStackSync">
+    <list name="player">
+      <int name="playerId"/>
+      <int name="chip"/>
+      <bool name="isMine"/>
+    </list>
+	<int name="pot"/>
+  </packet>
+  <packet name="C_ChipStackSync">
+    
+  </packet>
+  <packet name="S_UserDataSync">
+    <list name="player">
+      <int name="playerId"/>
+      <string name="playerName"/>
+      <bool name="isMine"/>
+    </list>
+  </packet>
+  <packet name="C_UserDataSync">
+    
+  </packet>
+  <packet name="S_DealerButton">
+    <int name="index"/>
+  </packet>
+  <packet name="C_DealerButton">
+    
+  </packet>
+  <packet name="S_Bet">
+    <int name="playerId"/>
+    <bool name="canCheck"/>
+    <bool name="canCall"/>
+    <bool name="canBet"/>
+    <bool name="canRaise"/>
+    <bool name="canFold"/>
+	<bool name="canAllIn"/>
+	<int name="minAmount"/>
+  </packet>
+  <packet name="C_Bet">
+    <int name="playerId"/>
+    <int name="chip"/>
+	<string name="info"/>
+  </packet>
+  <packet name="S_DealHoleCardsTrigger">
+    
+  </packet>
+  <packet name="C_DealHoleCardsTrigger">
+    
+  </packet>
+  <packet name="S_InGameLoadingComplete">
+  	
+  </packet>
+  <packet name="C_InGameLoadingComplete">
+  
+  </packet>
+  <packet name="S_CommunityCards">
+	<list name="card">
+	  <int name="rank"/>
+	  <int name="suit"/>
+	</list>
+  </packet>
+  <packet name="C_CommunityCards">
+  
+  </packet>
+
+  <packet name="S_ErrorCode">
+    <int name="code"/>
+    <string name="message"/>
+  </packet>
+  <packet name="C_ErrorCode">
+    <int name="code"/>
+    <string name="message"/>
+  </packet>
+
+  <packet name="S_EnterOk">
+    
+  </packet>
+  <packet name="C_EnterOk">
+
+  </packet>
+
+  <packet name="S_Fold">
+  	<int name="playerId"/>
+  </packet>
+  <packet name="C_Fold">
+  		
+  </packet>
+
+  <packet name="S_ShowDown">
+    <list name="hand1">
+      <int name="rank1"/>
+      <int name="suit1"/>
+    </list>
+	<list name="hand2">
+	  <int name="rank2"/>
+	  <int name="suit2"/>
+	</list>
+  </packet>
+  <packet name="C_ShowDown">
+  	
+  </packet>
+  
+  <packet name="S_Winner">
+    <string name="mainPot"/>
+    <string name="sidePot"/>
+  </packet>
+  <packet name="C_Winner">
+    
+  </packet>
+  
+  <packet name="S_LeaveInGame">
+    
+  </packet>
+  <packet name="C_LeaveInGame">
+    
+  </packet>
+</PDL>
